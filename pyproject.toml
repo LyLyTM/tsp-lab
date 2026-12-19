@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tsp-lab"
+version = "0.1.0"
+description = "Toy-scale simulation of the subexponential-time TSP algorithm (arXiv:2612.27184)"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["tsp_lab"]
